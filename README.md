@@ -16,8 +16,8 @@ A developer focused on **LLM / Agent systems**.
 
 | Project | Description | Tech |
 | --- | --- | --- |
-| [LLM-Wiki](https://github.com/detpecca/LLM-Wiki) | Independent implementation of "Retrieval as Reasoning": compiles documents into a bi-directionally linked structured wiki; an agent answers via traversal reasoning over `wiki_search` / `wiki_read`, with an Error Book for persistent self-correction | Python |
-| [dsh-llm-wiki](https://github.com/detpecca/dsh-llm-wiki) | DeepSeek Harness plugin wrapping the LLM-Wiki engine ([DSH-Wiki](https://github.com/detpecca/DSH-Wiki)) as 7 agent tools — search / read / ingest / stats / validate / fix / errorbook; zero-dependency thin adapter over the engine's CLI JSON channel | JavaScript |
+| [LLM-Wiki](https://github.com/detpecca/LLM-Wiki) | Independent implementation of "Retrieval as Reasoning": an LLM compiles documents into a bi-directionally linked structured wiki; an agent answers via traversal reasoning over `wiki_search` / `wiki_read` (native function calling with a JSON-action fallback), with an Error Book for persistent self-correction. Also serves as the engine layer for the DSH plugin via a machine-readable `--json` CLI (search / read / stats / validate / fix / ingest); document deletion is a deliberately human-only command | Python |
+| [dsh-llm-wiki](https://github.com/detpecca/dsh-llm-wiki) | DeepSeek Harness plugin that drives the [LLM-Wiki](https://github.com/detpecca/LLM-Wiki) engine directly as 7 agent tools — search / read / ingest / stats / validate / fix / errorbook; a zero-dependency thin adapter over the engine's CLI JSON channel (destructive deletes stay human-only, never exposed to the agent) | JavaScript |
 | [FusionRAG](https://github.com/detpecca/FusionRAG) | Graph-augmented RAG knowledge-base QA: entity/relation knowledge graph on top of vector retrieval, three-way hybrid search (local / global / naive) with rerank, answers grounded with citation tracing | Python |
 
 ## 📫 Contact
